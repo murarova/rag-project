@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+source/
+then/
+env/
+venv/
+.env/
+
+# Environment files
+.python-version
+
+# macOS metadata
+.DS_Store
+
+# Editor directories and files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Generated data
+vectorstore/
+assets/audio_transcript.json
+
