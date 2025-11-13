@@ -1,5 +1,4 @@
 import argparse
-import sys
 
 from langchain_google_genai._common import GoogleGenerativeAIError
 
@@ -42,7 +41,7 @@ if __name__ == "__main__":
         print("Using hybrid search (vector + BM25) for retrieval.")
 
         args = parse_arguments()
-
+        
         metadata_filter = {"access_level": "public"}
         
         retriever = HybridRetriever(
@@ -55,7 +54,6 @@ if __name__ == "__main__":
         )
         rag_chain = build_rag_chain(chat_model, retriever)
     
-        run_interactive = args.interactive or (args.question is None and sys.stdin.isatty())
         run_interactive_mode(rag_chain)
 
     except GoogleGenerativeAIError as exc:
