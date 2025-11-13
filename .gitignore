@@ -27,4 +27,5 @@ venv/
 # Generated data
 vectorstore/
 assets/audio_transcript.json
+.index_manifest.json
 
