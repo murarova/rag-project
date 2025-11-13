@@ -9,10 +9,11 @@ source/
 then/
 env/
 venv/
-.env/
+.env
 
 # Environment files
 .python-version
+.env
 
 # macOS metadata
 .DS_Store
