@@ -1,6 +1,6 @@
 # RAG Pipeline Project
 
-A production-ready Retrieval-Augmented Generation (RAG) pipeline that enables question-answering over PDF presentations and audio transcripts using Google Gemini AI, ChromaDB vector store, and hybrid search (vector similarity + BM25).
+A Retrieval-Augmented Generation (RAG) pipeline that enables question-answering over PDF presentations and audio transcripts using Google Gemini AI, ChromaDB vector store, and hybrid search (vector similarity + BM25).
 
 ## Features
 
